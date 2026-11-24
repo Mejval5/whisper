@@ -131,7 +131,8 @@ the manipulator reading of his reason for Otari and asks for a scene of his own.
 to the altar, downed twice, saved by the oil and a crit success, calls the retreat in character.
 10/11 the town day: leprosy lie, heals Arnold's victim with blood, buys Zarmavdian's book,
 follows Arnold into the Thirsty Alpaca instead of going for his sickle. 17/11 unmasks at a kobold
-("Jsme smrt"), maps the tunnels, holds Arnold back, crit by a rat assassin and dying.
+("Jsme smrt"), maps the tunnels, holds Arnold back, crit by a rat assassin and dying. 24/11
+revived by Rikkit's oil, slips past Nela's guards with a diversion, Wrin's reading, the Ring of Weight.
 
 ## Private call (31/10)
 

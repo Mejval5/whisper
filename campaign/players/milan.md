@@ -114,7 +114,8 @@ with Carman, currency ruling, leaves at the hour. 21/10 absent. 26/10 six-minute
 the system. 01/11 the last one standing, three rescues from the water, warp fire lore. 10/11 Crow's Casks,
 beer and alchemy, a workbench at Carman's. 17/11 kobold killed by a throat crit, bites a beer
 barrel, finds the oiled secret door, scouts to the cell grate alone, hunted by rat assassins
-from home; proposed a rule for talking in combat (one word free).
+from home; proposed a rule for talking in combat (one word free). 24/11 rocket-jumps Ezekiel to
+safety, revives him with oil, kills both assassins, stages the bodies, his cousin's ear.
 
 ## Signature quotes
 

@@ -28,12 +28,33 @@ each); older sessions keep their shared-mic mapping in `sessions/<session>/speak
 - 01/11/2026: Veru and Makak together at Veru's, both on **vrnk3014**; no makak4376 track.
 - 10/11/2026: Vojta, Makak and Milan each on their own account; Veru absent (no vrnk3014 track).
 - 17/11/2026: all four on their own account; Veru joined late (~01:58).
+- 24/11/2026: all four on their own account from the start.
 
 On a shared track, tell them apart by voice and grammar: Ezekiel speaks in masculine forms and
 formal, archaic Czech ("Vyražme", "avšak"), Trigwynn in feminine forms, Arnold in a male voice
 (possibly still the machine speech; it may go).
 
-## Where we are (after 2026-11-17, session 10)
+## Where we are (after 2026-11-24, session 11)
+
+- **Rat assassins dead.** Ezekiel was carried up to Nela's by Rikkit's rocket jump and revived with
+  Oil of Unlife; Arnold took a 36 crit and a cut tendon (−5 ft until healed); Trigwynn hit level 2
+  mid-fight, healed Arnold, Soul Siphoned and **raised a zombie** that grappled a rat. Rikkit killed
+  both. One severed ear on their string is **Rikkit's cousin's**. Rikkit staged the rat bodies among
+  the kobolds. Loot: scale mail, arbalest, claw blade, shortsword +1, potion, the ear string.
+- Rats "not from this planet" (Ezekiel). Dan: Rikkit did not understand their words, only squeaks.
+  Rikkit: they want him because of his grandfather, the great inventor.
+- Ezekiel escaped Nela's guards (she blames "the girl from the cellar"), bought a new Oil of Unlife
+  from **Wrin**, who read him: other visitors from other worlds are here, one searches and protects
+  someone without knowing why; cards fell: two rats and a flock of crows. Found the **Ring of Weight**.
+- Arnold told **Lardus** it is the smith (BfG); Lardus: not proof, the smith is a big man, catch the
+  culprit quietly at night, no heads on the board. Gave **handcuffs and 10 gp**, maybe a confiscated
+  pistol. Arnold warned the town burns in five days; guards want him to train them.
+- Trigwynn's night: Wrin read her: a **woman in black with black birds** seeks her and comes to town;
+  merciful death; "you won't leave this town without another corpse". Musical feud with Wrin in the
+  fishery; impaled herself on Ezekiel's spear. Rikkit built the flume brake overnight.
+- Full detail -> `sessions/2026-11-24_session/summary.md`.
+
+## Where we were (after 2026-11-17, session 10)
 
 - **Under the Thirsty Alpaca.** Down the shaft to the crossroads; four kobolds (Skrrik's patrol)
   killed. Arnold's dragon-mouth scatter hit Ezekiel (table vote: never Arnold himself).
@@ -189,6 +210,9 @@ Numbering follows the GM's `sezeni.md`, which counts an unrecorded crypt-fight s
 - **Session 10** (17/11/2026): Veru late. Kobolds at the Alpaca crossroads, Fenn's stash (BfG),
   secret door into Crow's Casks' cellar, grate under a garrison cell, Trigwynn at old Nela's, rat
   assassins after Rikkit, Ezekiel dying mid-fight. -> `sessions/2026-11-17_session/summary.md`
+- **Session 11** (24/11/2026): assassins killed, Trigwynn level 2 and her zombie, Ezekiel's Oil of
+  Unlife and Ring of Weight, Wrin's readings, Arnold accuses the smith to Lardus.
+  -> `sessions/2026-11-24_session/summary.md`
 
 ## Important NPCs
 
