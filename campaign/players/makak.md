@@ -163,6 +163,8 @@ tutor. 21/10 robot voice back as the group's favourite bit, the potion farce, "u
 17/11 leads the dungeon: scatter-shoots Ezekiel, smashes the stone door, fakes kobold tracks,
 writes "mocný Černovous" as bait, blames Carman; his power strip cut him out mid-fight. 24/11 burning
 oil on a rat, a crit-failed steal, a 36 crit; accuses the smith to Lardus, wants the armoury and a pistol.
+01/12 drives the night talk ("protect the survivor, in the interest of the future"), gives Ezekiel a
+Hero Point, grills Trigwynn on being human, hooks the sickle out of room 14.
 
 ## Signature quotes
 

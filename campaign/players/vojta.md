@@ -132,7 +132,8 @@ to the altar, downed twice, saved by the oil and a crit success, calls the retre
 10/11 the town day: leprosy lie, heals Arnold's victim with blood, buys Zarmavdian's book,
 follows Arnold into the Thirsty Alpaca instead of going for his sickle. 17/11 unmasks at a kobold
 ("Jsme smrt"), maps the tunnels, holds Arnold back, crit by a rat assassin and dying. 24/11
-revived by Rikkit's oil, slips past Nela's guards with a diversion, Wrin's reading, the Ring of Weight.
+revived by Rikkit's oil, slips past Nela's guards with a diversion, Wrin's reading, the Ring of Weight. 01/12 on Veru's
+mic: reveals he is hunting an item down there, gets his sickle back, kicks the pot that starts the fight.
 
 ## Private call (31/10)
 

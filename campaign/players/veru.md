@@ -131,7 +131,8 @@ results, worst tech evening. 26/10 defines her long-term goal and offers to shap
 free heals on principle. 10/11 absent (studying); Trigwynn slept at the fishery. 17/11 joins at
 two hours, still level 1, presses Arnold on killing innocents, climbs up to old Nela; studying
 8 to 21 for two more weeks. 24/11 levels up mid-fight, raises a zombie, refuses to be the healer,
-Wrin's death reading, sabotages Wrin's violin with her pipe.
+Wrin's death reading, sabotages Wrin's violin with her pipe. 01/12 on Vojta's mic after moving flat,
+"human for the purposes of this conversation", Command fails on a xulgath, Shield on Ezekiel.
 
 ## Signature quotes
 

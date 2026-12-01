@@ -13,8 +13,8 @@ recordings only. One file per player.
 
 ## Sources
 
-Eleven recordings between 2026-09-29 and 2026-11-24: eight group sessions and three private calls
-(Dan with Veru and Dan with Makak on 26/10, Dan with Vojta on 31/10). About 24 hours of audio.
+Twelve recordings between 2026-09-29 and 2026-12-01: nine group sessions and three private calls
+(Dan with Veru and Dan with Makak on 26/10, Dan with Vojta on 31/10). About 27 hours of audio.
 Veru was absent on 10/11.
 Session 7 (27/10) was not recorded.
 The same profiles live in the GM bot as `ai-plugins/.../pathfinder/references/hrac_<name>.md`,

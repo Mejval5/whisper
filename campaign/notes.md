@@ -29,12 +29,28 @@ each); older sessions keep their shared-mic mapping in `sessions/<session>/speak
 - 10/11/2026: Vojta, Makak and Milan each on their own account; Veru absent (no vrnk3014 track).
 - 17/11/2026: all four on their own account; Veru joined late (~01:58).
 - 24/11/2026: all four on their own account from the start.
+- 01/12/2026: Vojta and Veru together on **prkno** (override in the session folder); Milan absent.
 
 On a shared track, tell them apart by voice and grammar: Ezekiel speaks in masculine forms and
 formal, archaic Czech ("Vyražme", "avšak"), Trigwynn in feminine forms, Arnold in a male voice
 (possibly still the machine speech; it may go).
 
-## Where we are (after 2026-11-24, session 11)
+## Where we are (after 2026-12-01, session 12)
+
+- **Paused mid-fight** with three **xulgaths** in the old kobold den (floor 2, room 17, reached
+  through the natural cave 15 and a broken wall). Arnold prone, sickened, his ammo spilled; Ezekiel
+  in front with his sickle. Arnold acts first next time. Rikkit (Milan absent) is at the forge.
+- **Evening talk:** Ezekiel admitted he is looking for a specific item down there, from legends,
+  and his state is not the end of his road. Arnold: sent to a place and time to **protect someone
+  in the party, "in the interest of the future"**, doesn't know who; eye and hands are "side
+  effects". Arnold gave Ezekiel a Hero Point. Trigwynn to Arnold: human "for the purposes of this
+  conversation".
+- **Sickle and Trigwynn's bow recovered** from room 14 with a grappling hook; the fire rat still
+  won't enter water. Plan: a chain to drag it in later. Ezekiel won't face it without Rikkit.
+- Tamily offers **20 gp** from a fishermen's collection to finish the cellar; gave an old net.
+- Full detail -> `sessions/2026-12-01_session/summary.md`.
+
+## Where we were (after 2026-11-24, session 11)
 
 - **Rat assassins dead.** Ezekiel was carried up to Nela's by Rikkit's rocket jump and revived with
   Oil of Unlife; Arnold took a 36 crit and a cut tendon (−5 ft until healed); Trigwynn hit level 2
@@ -213,6 +229,8 @@ Numbering follows the GM's `sezeni.md`, which counts an unrecorded crypt-fight s
 - **Session 11** (24/11/2026): assassins killed, Trigwynn level 2 and her zombie, Ezekiel's Oil of
   Unlife and Ring of Weight, Wrin's readings, Arnold accuses the smith to Lardus.
   -> `sessions/2026-11-24_session/summary.md`
+- **Session 12** (01/12/2026): Milan absent, Vojta and Veru on one mic. Arnold and Ezekiel's night
+  talk, sickle back, xulgaths in room 17, paused mid-fight. -> `sessions/2026-12-01_session/summary.md`
 
 ## Important NPCs
 
